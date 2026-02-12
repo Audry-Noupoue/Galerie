@@ -1,0 +1,43 @@
+[
+  {
+    "uuid": "abc123",
+    "name": "amazon.ca",
+    "timestamp": "2025-11-27 15:30:02",
+    "password": "pwdaa",
+    "owner": "alice"
+  },
+  {
+    "uuid": "abc1234",
+    "name": "omnivox",
+    "timestamp": "2025-11-27 16:30:02",
+    "password": "pwdbb",
+    "owner": "bob"
+  },
+  {
+    "uuid": "abc1235",
+    "name": "Booking.com",
+    "timestamp": "2025-11-27 17:30:02",
+    "password": null,
+    "owner": "admin"
+  },
+  {
+    "uuid": "324039bd-e903-4e8b-b3e2-5aa5b7c388e1",
+    "name": "demo.txt",
+    "timestamp": "2025-12-14 13:46:34",
+    "password": "shawi",
+    "owner": "bob",
+    "options": {
+      "contains": "allo"
+    }
+  },
+  {
+    "uuid": "5807c3fb-2fac-4d5f-96b8-ae70956a2678",
+    "name": "demo.txt",
+    "timestamp": "2025-12-22 03:59:37",
+    "password": "shawi123",
+    "owner": "bob",
+    "options": {
+      "contains": "allo"
+    }
+  }
+]
